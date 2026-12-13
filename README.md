@@ -21,5 +21,4 @@ python3 06_weighted_null.py
 ```
 The pooling scripts (`03_*.py`) take a few minutes. `./run_all.sh path/to/minimumruns.xlsx` re-runs everything from the raw workbook.
 
-## Status
-Preprint in preparation. No licence has been chosen yet.
+
